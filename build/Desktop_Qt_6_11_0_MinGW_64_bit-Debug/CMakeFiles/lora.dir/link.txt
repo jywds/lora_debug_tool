@@ -1,0 +1,3 @@
+"C:\Program Files\CMake\bin\cmake.exe" -E rm -f CMakeFiles\lora.dir/objects.a
+D:\Qt\Tools\mingw1310_64\bin\ar.exe qc CMakeFiles\lora.dir/objects.a @CMakeFiles\lora.dir\objects1.rsp
+D:\Qt\Tools\mingw1310_64\bin\g++.exe -g -mwindows -Wl,--whole-archive CMakeFiles\lora.dir/objects.a -Wl,--no-whole-archive -o lora.exe -Wl,--out-implib,liblora.dll.a -Wl,--major-image-version,0,--minor-image-version,0 @CMakeFiles\lora.dir\linkLibs.rsp
